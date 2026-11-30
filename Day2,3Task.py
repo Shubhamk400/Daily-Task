@@ -234,4 +234,3 @@ new_scores = (75,) + scores[1:]
 print(scores)
 print(new_scores)
 
-p
