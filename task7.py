@@ -4,14 +4,18 @@
 for i in range(1, 21):
     print(i)
 '''2. Print the numbers from 20 down to 1 using a for loop.'''
-for i in range(20, 0, -1):
-    print(i)
+num = 20
+for i in range(20):
+    print(num)
+    num -= 1
 '''3. Print all even numbers between 1 and 50 using a for loop.'''
-for i in range(2, 51, 2):
-    print(i)
+for i in range (1,50):
+    if i%2 == 0:
+        print(i)
 '''4. Print all odd numbers between 1 and 30 using a for loop.'''
-for i in range(1, 31, 2):
-    print(i)
+for i in range(1,30):
+    if i %2 != 0:
+            print(i)
 
 '''5. Given a list of names, use a for loop to print each name on a separate line.
    Example list: ["Asha", "Ravi", "Meena", "Kiran"]'''
@@ -45,11 +49,10 @@ for i in word:
     if i.lower() in "aeiou":
         count += 1
 
-print(count)
+print("numbers of vowels in the text is:-",count)
 
 '''11. Print the numbers from 1 to 10 using a while loop.'''
 i = 1
-
 while i <= 10:
     print(i)
     i += 1
@@ -58,9 +61,9 @@ i = 10
 while i >= 1:
     print(i)
     i -= 1
-    print("Time's up!")
 
 print("Time's up!")
+
 '''13. Ask the user to enter numbers repeatedly. Stop when the user enters 0.'''
 while True:
     num = int(input("Enter number: "))
@@ -92,7 +95,6 @@ for i in range(1, 11):
     "Program completed" after the loop.'''
 for i in range(1, 6):
     pass
-
 print("Program completed")
 
 
