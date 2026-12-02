@@ -191,7 +191,8 @@ print(type(daysss))
 
 '''31. Store the coordinates 5, 8, and 12 in a tuple. Make a new
     tuple with the middle value changed to 10. Keep the other
-    entries in the same order and display both tuples.'''
+    entries in the same order and display both tuples.
+    '''
 coordinates = (5, 8, 12)
 new_coordinates = coordinates[:1] + (10,) + coordinates[2:]
 print(coordinates)
