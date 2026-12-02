@@ -7,45 +7,38 @@ print(type(a))
 print(type(b))
 print(type(c))
 print(type(d))
-'''2. A download took 4.75 seconds. Store the time as a number,
-   then store "4.75 seconds" as text. Display the type of each.'''
+'''2. A download took 4.75 seconds. Store the time as a number,then store "4.75 seconds" as text. Display the type of each.'''
 a = 4.75
 b = "4.75 seconds"
 print(type(a))
 print(type(b))
-'''3. Create a complex number with real part 4 and imaginary part -3.
-   Display the two parts separately.'''
+'''3. Create a complex number with real part 4 and imaginary part -3.Display the two parts separately.'''
 a = complex(4, -3)
 print(a.real)
 print(a.imag)
-'''4. Store False in a variable and display its type. Assign the text
-   "False" to the same variable and display its type again.'''
+'''4. Store False in a variable and display its type. Assign the text "False" to the same variable and display its type again.'''
 a = False
 print(type(a))
 a = "False"
 print(type(a))
 
-'''5. A shop has 8 notebooks in stock, and a customer wants 10.
-   Display whether the stock is enough to fill the order.'''
+'''5. A shop has 8 notebooks in stock, and a customer wants 10. Display whether the stock is enough to fill the order.'''
 stock = 8
 order = 10
 print(stock >= order)
 
-'''6. Two boxes each weigh 5 kg. Display whether their weights are
-   equal and whether their weights are different.'''
+'''6. Two boxes each weigh 5 kg. Display whether their weights are equal and whether their weights are different.'''
 a = 5
 b = 5
 print(a == b)
 print(a != b)
 
 
-'''7. A file is 12 MB. The upload limit is 12 MB. Display whether the
-   file size is within the limit, including the limit itself.'''
+'''7. A file is 12 MB. The upload limit is 12 MB. Display whether the file size is within the limit, including the limit itself.'''
 file_size = 12
 limit = 12
 print(file_size <= limit)
-'''8. Two tasks took 6 seconds and 9 seconds. Display whether the first
-   task took less time and whether the second task took more time.'''
+'''8. Two tasks took 6 seconds and 9 seconds. Display whether the first task took less time and whether the second task took more time.'''
 a = 6
 b = 9
 print(a < b)
@@ -126,7 +119,6 @@ print(merge)
 '''21. A list contains tea, coffee, tea, and juice. Find the first
     index of tea and count how many times tea appears.'''
 drink = ["tea","coffee","tea","juice"]
-
 print(drink.count("tea"))
 
 
@@ -186,13 +178,9 @@ print = num.count(12)
     and its type.'''
 
 daysss = ('Monday',)
-
 print(type(daysss))
 
-'''31. Store the coordinates 5, 8, and 12 in a tuple. Make a new
-    tuple with the middle value changed to 10. Keep the other
-    entries in the same order and display both tuples.
-    '''
+'''31. Store the coordinates 5, 8, and 12 in a tuple. Make a new tuple with the middle value changed to 10. Keep the other entries in the same order and display both tuples. '''
 coordinates = (5, 8, 12)
 new_coordinates = coordinates[:1] + (10,) + coordinates[2:]
 print(coordinates)
