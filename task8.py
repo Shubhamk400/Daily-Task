@@ -51,13 +51,15 @@ print(x)
 
 def check_string(text):
     if text == "":
-    	return False
+        return False
 
     for char in text:
         if char < "0" or char > "9":
-            		return False
+            return False
 
     return True
+
+
 x = check_string("12344")
 print(x)
 
