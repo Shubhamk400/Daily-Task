@@ -1,0 +1,9 @@
+bag
+shoes
+mobile
+bottle
+earphone
+
+milk
+curd
+potato
